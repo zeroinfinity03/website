@@ -1,0 +1,45 @@
+# Surya Vikram Singh
+
+> Applied AI/ML engineer based in Virginia. I take models into production and make them cheap and reliable to run: agents, retrieval, evaluation, and the telemetry underneath. On my own time I fine-tune, quantize and port open models so they run on the hardware people already own.
+
+Currently an Applied AI Engineer at Shivoy, Inc., building and running the agent platform behind client GenAI products on AWS. Open to Applied AI / ML engineering roles. Contact: vik03surya@gmail.com.
+
+Highlights:
+
+- Cut a production agent's input tokens by more than 50% with a centralized MCP tool server and semantic tool discovery, so the agent loads only the tool schemas a query needs.
+- Took a recommendation serving layer's p95 latency from 220 ms to under 40 ms at 500 requests per second with a precompute-and-cache design.
+- Removed 70% of a university team's reporting effort with an analytics agent.
+
+## Experience
+
+- Applied AI Engineer, Shivoy, Inc. (2025 to now): MCP tool server with semantic tool discovery; sandboxed code-execution agent loop; hybrid vector + BM25 retrieval with reranking on OpenSearch; LLM-as-a-judge release gate for prompt, embedding and retrieval changes; tracing, alarms and on-call.
+- Software Engineer, AI/ML, Cal State Fullerton, Office of Graduate Studies (2024 to 2025): analytics agent on LangChain behind FastAPI on AWS Lambda; on-the-fly Plotly charts through a Python REPL tool; Streamlit.
+- M.S. Information Systems, Cal State Fullerton (2023 to 2025): Data Science and Machine Learning specialization.
+- Software Engineer, iNeuron, Bengaluru (2020 to 2023): Flask serving layer for a production recommender; TF-IDF similarity engine; Redis precompute-and-cache; Docker, ECS/Fargate, CloudWatch alarms.
+
+## Projects
+
+- [Research Crew](https://github.com/zeroinfinity03): A LangGraph supervisor that splits a research question, fans out to specialist agents running concurrently against independent sources, then merges and de-duplicates their answers.
+- [KnowFlow](https://github.com/zeroinfinity03/knowflow-beta1.0): A fully local multimodal assistant on 4-bit Llama 3.2 with a ChromaDB pipeline: document Q&A across six file formats, with text, image and voice.
+- [SQLite MCP](https://github.com/zeroinfinity03/sqlite3-mcpserver): A local Model Context Protocol server with eight read-only database tools, so a model can inspect schemas and run safe SQL in plain language.
+- [Algospeak](https://github.com/zeroinfinity03/Algospeak-Aware-Content-Moderation): Two-stage moderation: a hot-reload normalizer for 100+ algospeak variants feeding a QLoRA-tuned Qwen2.5-3B classifier trained on 52K samples.
+- [Open Models](https://huggingface.co/zero0303/models): Qwen3 4B and LFM2.5 1.2B fine-tuned on a domain DSL, Qwen3-TTS 1.7B adapted to a single voice, and MLX 4/6/8-bit and GGUF builds, including a 4-bit multimodal MedGemma 4B.
+- [Kokoro · MLX](https://github.com/zeroinfinity03/kokoro-mlx-port): Kokoro-82M text-to-speech ported to Apple MLX and verified against the official PyTorch package: identical durations and word timings.
+- [Veena · MLX](https://github.com/zeroinfinity03/veena-mlx-port): Veena, a Hindi and English text-to-speech model, ported to Apple MLX and measured against the official transformers + SNAC route.
+- [Air-gapped Docs](https://github.com/zeroinfinity03/mib-doc-challenge-solution): An air-gapped document processing pipeline designed to run on low-resource hardware with high accuracy.
+- [Fraud Signal](https://github.com/zeroinfinity03/credit-card-fault_detection): Ensembles over 284K transactions for a 0.17% positive class, with SMOTE and threshold tuning for recall at a stable ROC-AUC.
+
+## Skills
+
+- Agents and LLMs: LangGraph, LangChain, MCP, Amazon Bedrock, OpenAI API, tool use
+- Retrieval and evaluation: OpenSearch, BM25 + vector hybrid search, reranking, ChromaDB, embeddings, LLM-as-a-judge
+- Models and training: PyTorch, Hugging Face, LoRA / QLoRA, quantization, MLX, GGUF
+- Backend and cloud: Python, TypeScript, Go, FastAPI, Redis, PostgreSQL, AWS, Docker, Kubernetes
+
+## Links
+
+- [Résumé (PDF)](/resume.pdf)
+- [GitHub](https://github.com/zeroinfinity03)
+- [Hugging Face](https://huggingface.co/zero0303/models)
+- [LinkedIn](https://www.linkedin.com/in/surya-singh-412564233/)
+- [LeetCode](https://leetcode.com/u/surya0303/)

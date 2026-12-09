@@ -5,9 +5,7 @@ Personal site. Static HTML, CSS and JS. No framework, no build step.
 ```
 index.html    markup + all content
 styles.css    design tokens, layout, light/dark themes
-script.js     theme toggle, banner canvas, loss-curve divider, scroll reveal
-assets/       avatar.jpg
-fonts/        Doto, Instrument Sans, JetBrains Mono (self-hosted, SIL OFL licences included)
+script.js     theme toggle, sticky nav, scroll reveal
 resume.pdf    linked from the hero
 _redirects    Netlify SPA fallback
 ```

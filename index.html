@@ -1,143 +1,177 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Surya Vikram Singh · Applied AI/ML Engineer</title>
-<meta name="description" content="Surya Vikram Singh, Applied AI/ML Engineer. Agents, retrieval and evaluation in production, and open models fine-tuned and quantized to run on the hardware people own." />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%2310110f'/><circle cx='16' cy='16' r='5' fill='%23c8f250'/></svg>" />
-<meta property="og:title" content="Surya Vikram Singh · Applied AI/ML Engineer" />
-<meta property="og:description" content="Agents, retrieval and evaluation in production, and open models fine-tuned and quantized to run on the hardware people own." />
-<meta property="og:type" content="website" />
-<meta property="og:image" content="assets/avatar.jpg" />
-<meta name="theme-color" content="#0f100f" media="(prefers-color-scheme: dark)" />
-<meta name="theme-color" content="#f3f2ec" media="(prefers-color-scheme: light)" />
-<link rel="preload" href="fonts/Doto.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="fonts/InstrumentSans.woff2" as="font" type="font/woff2" crossorigin />
-<script>
-  (function () {
-    var saved = localStorage.getItem('theme');
-    var dark = saved ? saved === 'dark' : !window.matchMedia('(prefers-color-scheme: light)').matches;
-    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  })();
-</script>
-<link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surya Vikram Singh, Software Engineer</title>
+<meta name="description" content="Software engineer, 4+ years. Backend first, applied AI now. I take AI models into production and make them cheap and reliable to run.">
+<meta property="og:title" content="Surya Vikram Singh, Software Engineer">
+<meta property="og:description" content="I take AI models into production and make them cheap and reliable to run.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;520;600;640&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='monospace'>S</text></svg>">
 </head>
 <body>
-<a class="skip" href="#about">Skip to content</a>
 
-<header class="topbar">
-  <a class="brand" href="#top"><span class="status" aria-hidden="true"></span>Surya Vikram Singh</a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#stack">Stack</a>
-    <a href="#contact">Contact</a>
-    <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
-      <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
-    </button>
-  </nav>
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="mark">Surya Vikram Singh <span>· Software Engineer</span></a>
+    <a class="nl" href="#work">Work</a>
+    <a class="nl" href="#experience">Experience</a>
+    <a class="nl" href="#toolkit">Toolkit</a>
+    <a class="nl" href="#contact">Contact</a>
+    <button class="icon-btn" id="theme" aria-label="Toggle theme">◑</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow rv"><span class="dot"></span> Open to Software Engineer / Applied AI roles</div>
+    <h1 class="rv">I take AI models into production, and make them cheap and reliable to run.</h1>
+    <p class="lede rv">Software engineer, four-plus years. I started in backend, owning the serving layer for a production recommendation system, and now I ship GenAI products into production for clients on AWS. Most of my work sits where the model meets the system: retrieval, evaluation, cost, and the telemetry underneath.</p>
+    <div class="cta rv">
+      <a class="btn primary" href="#work">See selected work →</a>
+      <a class="btn ghost" href="mailto:vik03surya@gmail.com">Email me</a>
+      <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+    </div>
+
+    <div class="metrics rv">
+      <div class="metric"><b>50%+</b><small>Input tokens cut on a production agent by redesigning how it loads its tools</small></div>
+      <div class="metric"><b>220ms → 40ms</b><small>p95 latency on a serving layer running at 500 requests per second</small></div>
+      <div class="metric"><b>70%</b><small>Reporting effort removed for a university team with an analytics agent</small></div>
+    </div>
+  </div>
 </header>
 
-<main id="top">
-  <div class="banner" aria-hidden="true">
-    <canvas id="space"></canvas>
-    <div class="banner-caption"><b>●</b> query → top-5 neighbours · cosine</div>
-  </div>
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">01</span><h2>Selected work</h2><span class="sec-note">Personal projects. Client work is under Experience.</span></div>
+    <div class="work">
 
-  <section class="masthead">
-    <div class="masthead-text">
-      <div class="eyebrow">Applied AI / ML Engineer · Virginia</div>
-      <h1>Surya Vikram<span>Singh</span></h1>
-      <p class="dek">I take models into production and make them cheap and reliable to run: agents, retrieval, evaluation, and the telemetry underneath. On my own time I fine-tune, quantize and port open models so they run on the hardware people already own.</p>
-      <div class="contact-line" id="contact">
-        <a href="mailto:vik03surya@gmail.com">vik03surya@gmail.com</a><span class="sep">·</span>
-        <a href="https://www.linkedin.com/in/surya-singh-412564233/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a><span class="sep">·</span>
-        <a href="https://github.com/zeroinfinity03" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a><span class="sep">·</span>
-        <a href="https://huggingface.co/zero0303/models" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-3.5 7a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm7 0a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM12 18c-2.6 0-4.6-1.6-5.2-3.8h10.4C16.6 16.4 14.6 18 12 18z"/></svg>Hugging Face</a><span class="sep">·</span>
-        <a href="resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6V2zm7 1.5V8h4.5L13 3.5zM8.5 12h8v1.5h-8V12zm0 3.5h8V17h-8v-1.5z"/></svg>Résumé</a>
+      <article class="proj rv">
+        <div class="proj-top">
+          <h3>Multi-Agent Research Assistant</h3>
+          <div class="proj-links"><a class="chip" href="https://github.com/zeroinfinity03/knowflow-beta1.0" target="_blank" rel="noopener">GitHub &#8599;</a></div>
+        </div>
+        <dl class="pl">
+          <dt>Problem</dt><dd>Research questions that span several independent sources mean opening each one, reading it separately, and reconciling the answers by hand.</dd>
+          <dt>Built</dt><dd>A supervisor on LangGraph that decomposes each request and fans out to specialist agents, each owning one data source and running concurrently. Their results are merged and de-duplicated into a single answer.</dd>
+          <dt>Outcome</dt><dd><strong>One grounded, citation-backed report</strong> from work that previously had to be reconciled manually.</dd>
+        </dl>
+        <div class="stack"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Multi-agent</span><span class="tag">Concurrency</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="proj-top">
+          <h3>Open-source fine-tuning &amp; quantization</h3>
+          <div class="proj-links"><a class="chip" href="https://huggingface.co/zero0303/models" target="_blank" rel="noopener">Hugging Face &#8599;</a></div>
+        </div>
+        <dl class="pl">
+          <dt>Problem</dt><dd>Good open models exist, but they do not fit on the hardware most people actually own.</dd>
+          <dt>Built</dt><dd>Fine-tuned Qwen3 4B and LFM2.5 1.2B on a domain-specific DSL, and Qwen3-TTS 1.7B on LJSpeech for single-speaker voice adaptation. Published MLX 4/6/8-bit and GGUF builds, plus a 4-bit multimodal MedGemma 4B.</dd>
+          <dt>Outcome</dt><dd><strong>Eight public model repos</strong>, each running on consumer hardware.</dd>
+        </dl>
+        <div class="stack"><span class="tag">PyTorch</span><span class="tag">LoRA / QLoRA</span><span class="tag">MLX</span><span class="tag">GGUF</span><span class="tag">Quantization</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">02</span><h2>Experience</h2></div>
+    <div class="xp">
+      <div class="row rv">
+        <div class="when">2025, Present</div>
+        <div>
+          <h3>Applied AI Engineer</h3>
+          <div class="org">Shivoy, Inc · Virginia</div>
+          <p>I build and run the agent platform behind client GenAI products on AWS. I designed a centralised MCP tool server with semantic tool discovery, so the agent loads only the two or three schemas a query needs instead of the whole catalog, which cut input tokens by more than 50% and the inference cost with them. I re-architected the agent loop from iterative tool-calling to sandboxed code execution, built the retrieval layer on OpenSearch with hybrid vector and BM25 search, and own the LLM-as-a-judge harness that gates every prompt, embedding and retrieval change before release. I run it in production too: the tracing, the alerts, and the debugging when something breaks.</p>
+        </div>
+      </div>
+      <div class="row rv">
+        <div class="when">2024, 2025</div>
+        <div>
+          <h3>Software Engineer, AI/ML</h3>
+          <div class="org">CSUF · Fullerton, CA</div>
+          <p>Replaced a manual reporting process with an analytics agent on LangChain's Pandas DataFrame Agent behind a FastAPI backend, with a Python REPL tool generating charts on the fly. Cut reporting effort by 70%, iterating weekly with the staff who used it.</p>
+        </div>
+      </div>
+      <div class="row rv">
+        <div class="when">2020, 2023</div>
+        <div>
+          <h3>Software Engineer</h3>
+          <div class="org">iNeuron · Bengaluru, India</div>
+          <p>Owned the Flask serving layer for a production recommendation system. Built the content-based recommender itself (TF-IDF and cosine similarity, +25% accuracy), scaled the read path with a Redis precompute-and-cache architecture, and carried the pager for it on AWS.</p>
+        </div>
+      </div>
+      <div class="row rv">
+        <div class="when">2023, 2025</div>
+        <div>
+          <h3>MS, Information Systems · Data Science &amp; ML</h3>
+          <div class="org">California State University, Fullerton</div>
+        </div>
       </div>
     </div>
-    <figure class="portrait">
-      <span class="det-label" aria-hidden="true">engineer 0.99</span>
-      <img src="assets/avatar.jpg" alt="Illustrated portrait of Surya Vikram Singh" width="640" height="640" />
-      <span class="bbox" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-    </figure>
-  </section>
-
-  <section class="meters reveal" aria-label="Highlights">
-    <div class="meter"><span class="key">Tokens</span><div class="val"><em>50%+</em></div><p>fewer input tokens on a production agent, by redesigning how it loads its tools</p></div>
-    <div class="meter"><span class="key">p95</span><div class="val">220→<em>40</em>ms</div><p>p95 latency on a serving layer running at 500 requests per second</p></div>
-    <div class="meter"><span class="key">Effort</span><div class="val"><em>70%</em></div><p>of a university team's reporting effort removed with an analytics agent</p></div>
-  </section>
-
-  <div class="loss-divider" aria-hidden="true">
-    <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path class="loss-val" id="lossVal" d="M0,30 L1200,30"/><path class="loss-train" id="lossTrain" d="M0,30 L1200,30"/></svg>
-    <div class="loss-legend"><span>train</span><span>val</span></div>
   </div>
+</section>
 
-  <section class="about" id="about">
-    <div class="exp reveal">
-      <div class="label">Experience</div>
-      <ul class="timeline">
-        <li><div class="tl-year">2025 — now</div><div class="tl-role"><strong>Applied AI Engineer</strong> @ Shivoy, Inc.</div><div class="tl-focus">MCP tool server with semantic tool discovery; sandboxed code-execution agent loop; hybrid vector + BM25 retrieval on OpenSearch; LLM-as-a-judge release gate; tracing and on-call</div></li>
-        <li><div class="tl-year">2024 — 2025</div><div class="tl-role"><strong>Software Engineer, AI/ML</strong> @ CSUF, Office of Graduate Studies</div><div class="tl-focus">Analytics agent on LangChain behind FastAPI on AWS Lambda; on-the-fly Plotly charts through a Python REPL tool; Streamlit</div></li>
-        <li><div class="tl-year">2023 — 2025</div><div class="tl-role"><strong>M.S. Information Systems</strong> @ Cal State Fullerton</div><div class="tl-focus">Data Science and Machine Learning specialization</div></li>
-        <li><div class="tl-year">2020 — 2023</div><div class="tl-role"><strong>Software Engineer</strong> @ iNeuron, Bengaluru</div><div class="tl-focus">Flask serving layer for a production recommender; TF-IDF similarity engine; Redis precompute-and-cache; Docker, ECS/Fargate, CloudWatch alarms</div></li>
-      </ul>
+<section id="toolkit">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">03</span><h2>Toolkit</h2><span class="sec-note">Things I've shipped with, not things I've read about</span></div>
+    <div class="kit">
+      <div class="rv">
+        <h4>Languages</h4>
+        <ul><li>Python</li><li>SQL</li><li>TypeScript</li><li>Go</li><li>Bash</li><li>Git</li><li>Object-oriented design</li><li>Design patterns</li><li>Code review</li><li>Testing</li></ul>
+      </div>
+      <div class="rv">
+        <h4>ML &amp; Generative AI</h4>
+        <ul><li>Model serving</li><li>PyTorch</li><li>PyTorch Lightning</li><li>SageMaker</li><li>Bedrock</li><li>Hugging Face</li><li>LoRA / QLoRA</li><li>Quantization</li><li>LangChain</li><li>LangGraph</li><li>MCP</li><li>RAG</li><li>Evaluation</li></ul>
+      </div>
+      <div class="rv">
+        <h4>Distributed Systems</h4>
+        <ul><li>Service design</li><li>Microservices</li><li>Event-driven pipelines</li><li>Caching &amp; invalidation</li><li>Fault tolerance</li><li>Graceful degradation</li><li>Latency tuning</li><li>Reliability &amp; scaling</li></ul>
+      </div>
+      <div class="rv">
+        <h4>Observability &amp; Operations</h4>
+        <ul><li>Telemetry</li><li>Monitoring &amp; alarms</li><li>Distributed tracing</li><li>Structured logging</li><li>Health checks</li><li>On-call escalation</li><li>CloudWatch</li><li>Performance profiling</li></ul>
+      </div>
+      <div class="rv">
+        <h4>Backend &amp; Data</h4>
+        <ul><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>Pydantic</li><li>async/await</li><li>PostgreSQL</li><li>DynamoDB</li><li>Redis</li><li>S3</li><li>OpenSearch</li><li>ETL pipelines</li></ul>
+      </div>
+      <div class="rv">
+        <h4>Cloud &amp; SDLC</h4>
+        <ul><li>AWS EC2</li><li>Lambda</li><li>API Gateway</li><li>ECS / Fargate</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>GitHub Actions</li><li>Release automation</li><li>Documentation</li></ul>
+      </div>
     </div>
-    <div class="prose reveal">
-      <p>Hi, I'm <strong>Surya</strong>. I'm an applied AI/ML engineer: I take models into production and make them cheap and reliable to run. I'm an Applied AI Engineer at <strong>Shivoy</strong>, where I build and run the agent platform behind client GenAI products on AWS.</p>
-      <p>There I designed a centralized MCP tool server with semantic tool discovery, so the agent loads only the two or three tool schemas a query needs instead of the whole catalog. That cut input tokens by more than half, and the inference bill with them. I re-architected the agent loop from iterative tool-calling to sandboxed code execution, built the retrieval layer with hybrid vector and BM25 search and reranking, and own the LLM-as-a-judge harness that gates every prompt, embedding and retrieval change before it ships. I run it in production too: the traces, the alarms, and the debugging when something breaks.</p>
-      <p>I started in backend. At <strong>iNeuron</strong> in Bengaluru I owned the serving layer for a production recommendation system and took its p95 latency from 220 ms to under 40 ms at 500 requests a second with a precompute-and-cache design. Then came a Master's in Information Systems at <strong>Cal State Fullerton</strong>, where I also built an analytics agent for the Office of Graduate Studies that cut their reporting effort by 70%.</p>
-      <p>On my own time I work on models that run on the hardware people already own. I fine-tune and quantize open models and publish MLX and GGUF builds, and I port speech models to Apple MLX and check them against the reference implementations, output for output.</p>
-      <p>Below are the projects I'm building and researching. Always happy to talk about agents, retrieval, evals or on-device inference, so feel free to reach out.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="rv">Let's talk.</h2>
+    <p class="rv">I'm open to software engineering and applied AI roles. The fastest way to reach me is email.</p>
+    <div class="links rv">
+      <a class="btn primary" href="mailto:vik03surya@gmail.com">vik03surya@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/surya-singh-412564233/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn ghost" href="https://github.com/zeroinfinity03" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn ghost" href="https://huggingface.co/zero0303/models" target="_blank" rel="noopener">Hugging Face ↗</a>
+      <a class="btn ghost" href="https://leetcode.com/u/surya0303/" target="_blank" rel="noopener">LeetCode ↗</a>
     </div>
-  </section>
-
-  <section class="work" id="work">
-    <div class="section-head reveal"><h2>Projects &amp; Research</h2><span class="side">Selected work</span></div>
-    <p class="work-note reveal">Personal and open-source work across multi-agent systems, retrieval, tool servers, fine-tuning, model ports and classic ML. Client work lives under Experience.</p>
-    <div class="legend reveal" aria-hidden="true"><span><span class="dot"></span>Agents &amp; retrieval</span><span><span class="dot blue"></span>Models &amp; on-device</span><span><span class="dot coral"></span>ML &amp; data</span></div>
-
-    <a class="proj reveal" href="https://github.com/zeroinfinity03" target="_blank" rel="noopener"><span class="p-num">01</span><span class="p-name">Research Crew</span><span class="p-cat"><span class="dot"></span>Multi-agent</span><span class="p-desc">A LangGraph supervisor that splits a research question and fans out to specialist agents running concurrently against independent sources, then merges and de-duplicates their answers.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://github.com/zeroinfinity03/knowflow-beta1.0" target="_blank" rel="noopener"><span class="p-num">02</span><span class="p-name">KnowFlow</span><span class="p-cat"><span class="dot"></span>Local RAG</span><span class="p-desc">A fully local multimodal assistant on 4-bit Llama 3.2 with a ChromaDB pipeline: document Q&amp;A across six file formats, with text, image and voice.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://github.com/zeroinfinity03/sqlite3-mcpserver" target="_blank" rel="noopener"><span class="p-num">03</span><span class="p-name">SQLite MCP</span><span class="p-cat"><span class="dot"></span>Tool server</span><span class="p-desc">A local Model Context Protocol server with eight read-only database tools, so a model can inspect schemas and run safe SQL in plain language.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://github.com/zeroinfinity03/Algospeak-Aware-Content-Moderation" target="_blank" rel="noopener"><span class="p-num">04</span><span class="p-name">Algospeak</span><span class="p-cat"><span class="dot blue"></span>QLoRA classifier</span><span class="p-desc">Two-stage moderation: a hot-reload normalizer for 100+ algospeak variants feeding a QLoRA-tuned Qwen2.5-3B classifier trained on 52K samples.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://huggingface.co/zero0303/models" target="_blank" rel="noopener"><span class="p-num">05</span><span class="p-name">Open Models</span><span class="p-cat"><span class="dot blue"></span>Fine-tune · quantize</span><span class="p-desc">Qwen3 4B and LFM2.5 1.2B fine-tuned on a domain DSL, Qwen3-TTS 1.7B adapted to a single voice, and MLX 4/6/8-bit and GGUF builds, including a 4-bit multimodal MedGemma 4B.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://github.com/zeroinfinity03/kokoro-mlx-port" target="_blank" rel="noopener"><span class="p-num">06</span><span class="p-name">Kokoro · MLX</span><span class="p-cat"><span class="dot blue"></span>Model port</span><span class="p-desc">Kokoro-82M text-to-speech ported to Apple MLX and verified against the official PyTorch package: identical durations and word timings.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://github.com/zeroinfinity03/veena-mlx-port" target="_blank" rel="noopener"><span class="p-num">07</span><span class="p-name">Veena · MLX</span><span class="p-cat"><span class="dot blue"></span>Model port</span><span class="p-desc">Veena, a Hindi and English text-to-speech model, ported to Apple MLX and measured against the official transformers + SNAC route.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://github.com/zeroinfinity03/mib-doc-challenge-solution" target="_blank" rel="noopener"><span class="p-num">08</span><span class="p-name">Air-gapped Docs</span><span class="p-cat"><span class="dot coral"></span>Document AI</span><span class="p-desc">An air-gapped document processing pipeline designed to run on low-resource hardware with high accuracy.</span><span class="p-arrow">↗</span></a>
-    <a class="proj reveal" href="https://github.com/zeroinfinity03/credit-card-fault_detection" target="_blank" rel="noopener"><span class="p-num">09</span><span class="p-name">Fraud Signal</span><span class="p-cat"><span class="dot coral"></span>Classic ML</span><span class="p-desc">Ensembles over 284K transactions for a 0.17% positive class, with SMOTE and threshold tuning for recall at a stable ROC-AUC.</span><span class="p-arrow">↗</span></a>
-  </section>
-
-  <section class="stack" id="stack">
-    <div class="section-head reveal"><h2>Stack</h2><span class="side">What I work with</span></div>
-    <div class="stack-grid">
-      <div class="group reveal"><h3>Agents &amp; LLMs</h3><ul><li>LangGraph</li><li>LangChain</li><li>MCP</li><li>Bedrock</li><li>OpenAI API</li><li>Tool use</li></ul></div>
-      <div class="group reveal"><h3>Retrieval &amp; evals</h3><ul><li>OpenSearch</li><li>BM25 + vector</li><li>Reranking</li><li>ChromaDB</li><li>Embeddings</li><li>LLM-as-judge</li></ul></div>
-      <div class="group reveal"><h3>Models &amp; training</h3><ul><li>PyTorch</li><li>Hugging Face</li><li>LoRA / QLoRA</li><li>Quantization</li><li>MLX</li><li>GGUF</li></ul></div>
-      <div class="group reveal"><h3>Backend &amp; cloud</h3><ul><li>Python</li><li>TypeScript</li><li>Go</li><li>FastAPI</li><li>Redis</li><li>PostgreSQL</li><li>AWS</li><li>Docker</li><li>Kubernetes</li></ul></div>
-    </div>
-  </section>
-</main>
+  </div>
+</section>
 
 <footer>
-  <div class="now-card"><span class="status" aria-hidden="true"></span><p><b>Currently</b>Shipping agents and retrieval at Shivoy. Open to Applied AI / ML engineering roles.</p></div>
-  <nav class="footer-links" aria-label="Elsewhere">
-    <a href="mailto:vik03surya@gmail.com">Email</a>
-    <a href="https://www.linkedin.com/in/surya-singh-412564233/" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://github.com/zeroinfinity03" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://huggingface.co/zero0303/models" target="_blank" rel="noopener">Hugging Face</a>
-    <a href="https://leetcode.com/u/surya0303/" target="_blank" rel="noopener">LeetCode</a>
-    <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
-  </nav>
-  <p class="footer-meta">© 2026 Surya Vikram Singh</p>
-  <figure class="quote">
-    <blockquote>“What I cannot create, I do not understand.”</blockquote>
-    <figcaption>Richard Feynman</figcaption>
-  </figure>
+  <div class="wrap">
+    <span>Surya Vikram Singh · Manassas, Virginia</span>
+    <span>Built as a static site. No framework, no build step.</span>
+  </div>
 </footer>
 
 <script src="script.js"></script>

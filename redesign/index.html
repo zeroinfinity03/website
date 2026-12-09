@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Surya portfolio · design options</title>
+<style>
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f4f4f1; color: #1b1b1b; }
+  header { padding: 28px 36px 8px; }
+  h1 { font-size: 20px; margin: 0 0 4px; font-weight: 600; }
+  p { margin: 0; color: #666; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 24px 36px 40px; }
+  a.opt { display: block; text-decoration: none; color: inherit; border: 1px solid #ddd; border-radius: 14px; overflow: hidden; background: #fff; transition: transform .15s, box-shadow .15s; }
+  a.opt:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(0,0,0,.4); }
+  .frame { height: 520px; overflow: hidden; position: relative; border-bottom: 1px solid #eee; }
+  .frame iframe { width: 1280px; height: 1300px; border: 0; transform: scale(.5); transform-origin: 0 0; pointer-events: none; }
+  .cap { padding: 14px 18px; }
+  .cap b { display: block; font-size: 15px; }
+  .cap span { font-size: 13px; color: #777; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><h1>Surya Vikram Singh · portfolio, two directions</h1><p>Same structure as chandravikram.com (banner, name + portrait, animated divider, experience beside the story, numbered work index, quote footer), each with its own theme. Click one to open it.</p></header>
+<div class="grid">
+  <a class="opt" href="design-a/"><div class="frame"><iframe src="design-a/" title="Design A preview" loading="lazy"></iframe></div><div class="cap"><b>A · Inference</b><span>Dark first. An embedding space where your pointer runs a nearest-neighbour query, a portrait in a detection box, a training-loss divider, and the work as a numbered project index.</span></div></a>
+  <a class="opt" href="design-b/"><div class="frame"><iframe src="design-b/" title="Design B preview" loading="lazy"></iframe></div><div class="cap"><b>B · Blueprint</b><span>Light first, engineering-paper grid. An animated schematic of an agent request, a spec sheet of results, a latency-drop divider, filterable work index. Leans into the production systems side.</span></div></a>
+</div>
+</body>
+</html>
