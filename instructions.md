@@ -1,15 +1,15 @@
 # Instructions for Surya's coding agent
 
-This folder holds two proposed redesigns of Surya's personal site. They were prepared for Surya to review. **Nothing here replaces the live site.** Surya decides whether to adopt one, and you act only on his instructions.
+The `redesign/` folder in this repo holds two proposed redesigns of Surya's personal site. They were prepared for Surya to review. **Nothing here replaces the live site.** Surya decides whether to adopt one, and you act only on his instructions.
 
-## The live site, and why this folder doesn't change it
+## The live site, and why `redesign/` doesn't change it
 
 - The repo root (`index.html`, `styles.css`, `script.js`, `resume.pdf`, `_redirects`, `netlify.toml`) is the live site. Netlify deploys it from `main` with publish directory `.` and no build step.
-- Everything new is inside `redesign/`. If this folder is merged into `main`, the homepage stays the same. The drafts only become reachable at `/redesign/`. Real files are served before the `_redirects` fallback (`/* /index.html 200`), so those paths work.
-- Every page in this folder has `<meta name="robots" content="noindex">`, so search engines skip the drafts.
+- Everything new is inside `redesign/`. If it is merged into `main`, the homepage stays the same. The drafts only become reachable at `/redesign/`. Real files are served before the `_redirects` fallback (`/* /index.html 200`), so those paths work.
+- Every page in `redesign/` has `<meta name="robots" content="noindex">`, so search engines skip the drafts.
 - Do not edit the root files, `netlify.toml` or `_redirects` unless Surya asks you to adopt a design.
 
-## What is in this folder
+## What is in `redesign/`
 
 ```
 redesign/
@@ -24,8 +24,9 @@ redesign/
     resume.pdf        identical copy of the root resume.pdf
   screenshots/        full-page captures of design A (desktop dark and light, phone)
   llms.txt            plain-text profile for AI assistants (llmstxt.org format), ready for the root
-  instructions.md     this file
 ```
+
+This file, `instructions.md`, sits at the repo root so you find it first. It is not linked from any page, but because Netlify publishes the whole repo, it becomes readable at `/instructions.md` once merged. Keep anything private out of it.
 
 Each design is a single HTML file: CSS and JS are inline, and there is no framework or build step. Both read and write the theme choice in `localStorage` (`sv-theme-a` and `sv-theme-b`).
 
@@ -52,7 +53,7 @@ Do this on a new branch and open a pull request for him to approve. Never push t
 2. Move `redesign/llms.txt` to the repo root (`/llms.txt`), and check it matches what the site says.
 3. Update `README.md` so its file list matches the new layout.
 4. Preview locally: check dark and light themes, a phone width, the résumé link, every project link, and that the console shows no errors.
-5. When the new homepage is merged and live, delete `redesign/`, unless Surya wants to keep it.
+5. When the new homepage is merged and live, delete `redesign/`, unless Surya wants to keep it, and update this file to describe the site as it then is.
 
 The reference adoption of design A is in this repo's history: commit `8f58b17` on branch `redesign/applied-ai-ml`.
 
